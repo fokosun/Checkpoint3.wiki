@@ -1,6 +1,8 @@
 So, for the purpose of building this API, i used [Slim](http://www.slimframework.com/).
 
 Your composer.json should look like this:
+
+
         "require": {
         "slim/slim": "^2.6",
         "vlucas/phpdotenv": "^2.1",
